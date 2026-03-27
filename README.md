@@ -54,15 +54,15 @@ index=main "Failed password"
 ## Screenshots
 
 ### Data Uploaded
-![Data](screenshots/data_uploaded.png)
+![Data](Screenshots/data_uploaded.png)
 
 ### Failed Logins
-![Failed](screenshots/failed_logins.png)
+![Failed](Screenshots/failed_logins.png)
 
 ### IP Analysis
-![IP](screenshots/ip_analysis.png)
+![IP](Screenshots/ip_analysis.png)
 
 ### Brute Force Detection
-![Brute](screenshots/bruteforce_detected.png)
+![Brute](Screenshots/bruteforce_detected.png)
 
 ### Attack Timeline

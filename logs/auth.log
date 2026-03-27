@@ -1,0 +1,213 @@
+2026-03-24T11:55:06.282355+05:30 Dark gdm-launch-environment]: pam_unix(gdm-launch-environment:session): session opened for user gdm(uid=121) by (uid=0)
+2026-03-24T11:55:06.295182+05:30 Dark systemd-logind[783]: New session c1 of user gdm.
+2026-03-24T11:55:06.340893+05:30 Dark (systemd): pam_unix(systemd-user:session): session opened for user gdm(uid=121) by gdm(uid=0)
+2026-03-24T11:55:09.424855+05:30 Dark polkitd[761]: Registered Authentication Agent for unix-session:c1 (system bus name :1.38 [/usr/bin/gnome-shell], object path /org/freedesktop/PolicyKit1/AuthenticationAgent, locale en_IN)
+2026-03-24T11:55:21.869237+05:30 Dark gdm-password]: gkr-pam: unable to locate daemon control file
+2026-03-24T11:55:21.869312+05:30 Dark gdm-password]: gkr-pam: stashed password to try later in open session
+2026-03-24T11:55:21.881267+05:30 Dark gdm-password]: pam_unix(gdm-password:session): session opened for user dark(uid=1000) by dark(uid=0)
+2026-03-24T11:55:21.899840+05:30 Dark systemd-logind[783]: New session 2 of user dark.
+2026-03-24T11:55:21.917189+05:30 Dark (systemd): pam_unix(systemd-user:session): session opened for user dark(uid=1000) by dark(uid=0)
+2026-03-24T11:55:22.209315+05:30 Dark gdm-password]: gkr-pam: unlocked login keyring
+2026-03-24T11:55:22.813372+05:30 Dark gnome-keyring-daemon[1891]: The PKCS#11 component was already initialized
+2026-03-24T11:55:22.814020+05:30 Dark gnome-keyring-daemon[2055]: discover_other_daemon: 1
+2026-03-24T11:55:22.819207+05:30 Dark gnome-keyring-daemon[1891]: The Secret Service was already initialized
+2026-03-24T11:55:22.820046+05:30 Dark gnome-keyring-daemon[2058]: discover_other_daemon: 1
+2026-03-24T11:55:22.820350+05:30 Dark gnome-keyring-daemon[2059]: discover_other_daemon: 1
+2026-03-24T11:55:24.278119+05:30 Dark polkitd[761]: Registered Authentication Agent for unix-session:2 (system bus name :1.77 [/usr/bin/gnome-shell], object path /org/freedesktop/PolicyKit1/AuthenticationAgent, locale en_IN)
+2026-03-24T11:55:25.965845+05:30 Dark gdm-launch-environment]: pam_unix(gdm-launch-environment:session): session closed for user gdm
+2026-03-24T11:55:25.977019+05:30 Dark systemd-logind[783]: Session c1 logged out. Waiting for processes to exit.
+2026-03-24T11:55:25.985677+05:30 Dark polkitd[761]: Unregistered Authentication Agent for unix-session:c1 (system bus name :1.38, object path /org/freedesktop/PolicyKit1/AuthenticationAgent, locale en_IN) (disconnected from bus)
+2026-03-24T11:55:25.989212+05:30 Dark systemd-logind[783]: Removed session c1.
+2026-03-24T11:55:30.002334+05:30 Dark PackageKit: uid 1000 is trying to obtain org.freedesktop.packagekit.system-sources-refresh auth (only_trusted:0)
+2026-03-24T11:55:30.005340+05:30 Dark PackageKit: uid 1000 obtained auth for org.freedesktop.packagekit.system-sources-refresh
+2026-03-24T11:55:35.448057+05:30 Dark (sd-pam): pam_unix(systemd-user:session): session closed for user gdm
+2026-03-24T11:56:27.535216+05:30 Dark pkexec: pam_unix(polkit-1:session): session opened for user root(uid=0) by dark(uid=1000)
+2026-03-24T11:56:27.536283+05:30 Dark pkexec[4091]: dark: Executing command [USER=root] [TTY=unknown] [CWD=/home/dark] [COMMAND=/usr/lib/update-notifier/package-system-locked]
+2026-03-24T11:56:29.887977+05:30 Dark PackageKit: uid 1000 is trying to obtain org.freedesktop.packagekit.system-sources-refresh auth (only_trusted:0)
+2026-03-24T11:56:29.892138+05:30 Dark PackageKit: uid 1000 obtained auth for org.freedesktop.packagekit.system-sources-refresh
+2026-03-24T11:56:48.286894+05:30 Dark gnome-keyring-daemon[1891]: asked to register item /org/freedesktop/secrets/collection/login/1, but it's already registered
+2026-03-24T11:58:24.899553+05:30 Dark systemd-logind[783]: Watching system buttons on /dev/input/event13 (Nothing Ear (open) (AVRCP))
+2026-03-24T11:59:24.688799+05:30 Dark pkexec: pam_unix(polkit-1:session): session opened for user root(uid=0) by dark(uid=1000)
+2026-03-24T11:59:24.689518+05:30 Dark pkexec[6129]: dark: Executing command [USER=root] [TTY=unknown] [CWD=/home/dark] [COMMAND=/usr/lib/update-notifier/package-system-locked]
+2026-03-24T12:02:49.837632+05:30 Dark polkitd[761]: Reloading rules
+2026-03-24T12:02:49.837766+05:30 Dark polkitd[761]: Collecting garbage unconditionally...
+2026-03-24T12:02:49.837818+05:30 Dark polkitd[761]: Loading rules from directory /etc/polkit-1/rules.d
+2026-03-24T12:02:49.837862+05:30 Dark polkitd[761]: Loading rules from directory /usr/share/polkit-1/rules.d
+2026-03-24T12:02:49.841884+05:30 Dark polkitd[761]: Finished loading, compiling and executing 16 rules
+2026-03-24T12:02:49.841978+05:30 Dark polkitd[761]: Reloading rules
+2026-03-24T12:02:49.842026+05:30 Dark polkitd[761]: Collecting garbage unconditionally...
+2026-03-24T12:02:49.842069+05:30 Dark polkitd[761]: Loading rules from directory /etc/polkit-1/rules.d
+2026-03-24T12:02:49.842114+05:30 Dark polkitd[761]: Loading rules from directory /usr/share/polkit-1/rules.d
+2026-03-24T12:02:49.847863+05:30 Dark polkitd[761]: Finished loading, compiling and executing 16 rules
+2026-03-24T12:02:50.588854+05:30 Dark polkitd[761]: Reloading rules
+2026-03-24T12:02:50.588928+05:30 Dark polkitd[761]: Collecting garbage unconditionally...
+2026-03-24T12:02:50.588975+05:30 Dark polkitd[761]: Loading rules from directory /etc/polkit-1/rules.d
+2026-03-24T12:02:50.589014+05:30 Dark polkitd[761]: Loading rules from directory /usr/share/polkit-1/rules.d
+2026-03-24T12:02:50.591605+05:30 Dark polkitd[761]: Finished loading, compiling and executing 16 rules
+2026-03-24T12:02:50.591674+05:30 Dark polkitd[761]: Reloading rules
+2026-03-24T12:02:50.591716+05:30 Dark polkitd[761]: Collecting garbage unconditionally...
+2026-03-24T12:02:50.591754+05:30 Dark polkitd[761]: Loading rules from directory /etc/polkit-1/rules.d
+2026-03-24T12:02:50.591803+05:30 Dark polkitd[761]: Loading rules from directory /usr/share/polkit-1/rules.d
+2026-03-24T12:02:50.594265+05:30 Dark polkitd[761]: Finished loading, compiling and executing 16 rules
+2026-03-24T12:05:01.859954+05:30 Dark CRON[11961]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-03-24T12:05:01.863572+05:30 Dark CRON[11961]: pam_unix(cron:session): session closed for user root
+2026-03-24T12:11:56.190484+05:30 Dark dbus-daemon[744]: [system] Rejected send message, 0 matched rules; type="method_return", sender=":1.74" (uid=1000 pid=1887 comm="/usr/bin/wireplumber" label="unconfined") interface="(unset)" member="(unset)" error name="(unset)" requested_reply="0" destination=":1.4" (uid=0 pid=742 comm="/usr/libexec/bluetooth/bluetoothd" label="unconfined")
+2026-03-24T12:15:01.879183+05:30 Dark CRON[12023]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-03-24T12:15:01.888986+05:30 Dark CRON[12023]: pam_unix(cron:session): session closed for user root
+2026-03-24T12:17:01.900205+05:30 Dark CRON[12027]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-03-24T12:17:01.903714+05:30 Dark CRON[12027]: pam_unix(cron:session): session closed for user root
+2026-03-24T12:22:49.698013+05:30 Dark gnome-keyring-daemon[1891]: asked to register item /org/freedesktop/secrets/collection/login/1, but it's already registered
+2026-03-24T12:25:01.914347+05:30 Dark CRON[12899]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-03-24T12:25:01.917453+05:30 Dark CRON[12899]: pam_unix(cron:session): session closed for user root
+2026-03-24T12:30:01.931641+05:30 Dark CRON[13010]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-03-24T12:30:01.937767+05:30 Dark CRON[13010]: pam_unix(cron:session): session closed for user root
+2026-03-24T12:35:01.946382+05:30 Dark CRON[13076]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-03-24T12:35:01.950694+05:30 Dark CRON[13076]: pam_unix(cron:session): session closed for user root
+2026-03-24T12:45:01.961614+05:30 Dark CRON[13259]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-03-24T12:45:01.964833+05:30 Dark CRON[13259]: pam_unix(cron:session): session closed for user root
+2026-03-24T12:55:01.972687+05:30 Dark CRON[13336]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-03-24T12:55:01.977282+05:30 Dark CRON[13336]: pam_unix(cron:session): session closed for user root
+2026-03-24T12:56:29.969429+05:30 Dark systemd-logind[783]: Watching system buttons on /dev/input/event13 (Nothing Ear (open) (AVRCP))
+2026-03-24T13:05:01.985170+05:30 Dark CRON[13785]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-03-24T13:05:01.988402+05:30 Dark CRON[13785]: pam_unix(cron:session): session closed for user root
+2026-03-24T13:08:05.183957+05:30 Dark systemd-logind[783]: The system will power off now!
+2026-03-24T13:08:05.232617+05:30 Dark systemd-logind[783]: System is powering down.
+2026-03-24T13:08:05.319008+05:30 Dark gdm-password]: pam_unix(gdm-password:session): session closed for user dark
+2026-03-27T11:00:47.418557+05:30 Dark systemd-logind[784]: New seat seat0.
+2026-03-27T11:00:47.418563+05:30 Dark systemd-logind[784]: Watching system buttons on /dev/input/event2 (Power Button)
+2026-03-27T11:00:47.418634+05:30 Dark systemd-logind[784]: Watching system buttons on /dev/input/event1 (Lid Switch)
+2026-03-27T11:00:47.418640+05:30 Dark systemd-logind[784]: Watching system buttons on /dev/input/event0 (Sleep Button)
+2026-03-27T11:00:47.418644+05:30 Dark systemd-logind[784]: Watching system buttons on /dev/input/event3 (AT Translated Set 2 keyboard)
+2026-03-27T11:00:47.422387+05:30 Dark systemd-logind[784]: Watching system buttons on /dev/input/event4 (ThinkPad Extra Buttons)
+2026-03-27T11:00:47.414493+05:30 Dark polkitd[759]: Loading rules from directory /etc/polkit-1/rules.d
+2026-03-27T11:00:47.414805+05:30 Dark polkitd[759]: Loading rules from directory /usr/share/polkit-1/rules.d
+2026-03-27T11:00:47.463917+05:30 Dark polkitd[759]: Finished loading, compiling and executing 16 rules
+2026-03-27T11:00:47.465385+05:30 Dark polkitd[759]: Acquired the name org.freedesktop.PolicyKit1 on the system bus
+2026-03-27T11:00:51.917144+05:30 Dark gdm-launch-environment]: pam_unix(gdm-launch-environment:session): session opened for user gdm(uid=121) by (uid=0)
+2026-03-27T11:00:51.991361+05:30 Dark systemd-logind[784]: New session c1 of user gdm.
+2026-03-27T11:00:52.058456+05:30 Dark (systemd): pam_unix(systemd-user:session): session opened for user gdm(uid=121) by gdm(uid=0)
+2026-03-27T11:00:56.385622+05:30 Dark polkitd[759]: Registered Authentication Agent for unix-session:c1 (system bus name :1.38 [/usr/bin/gnome-shell], object path /org/freedesktop/PolicyKit1/AuthenticationAgent, locale en_IN)
+2026-03-27T11:04:38.475382+05:30 Dark gdm-password]: gkr-pam: unable to locate daemon control file
+2026-03-27T11:04:38.476334+05:30 Dark gdm-password]: gkr-pam: stashed password to try later in open session
+2026-03-27T11:04:38.490887+05:30 Dark gdm-password]: pam_unix(gdm-password:session): session opened for user dark(uid=1000) by dark(uid=0)
+2026-03-27T11:04:38.512209+05:30 Dark systemd-logind[784]: New session 2 of user dark.
+2026-03-27T11:04:38.547136+05:30 Dark (systemd): pam_unix(systemd-user:session): session opened for user dark(uid=1000) by dark(uid=0)
+2026-03-27T11:04:39.119062+05:30 Dark gdm-password]: gkr-pam: unlocked login keyring
+2026-03-27T11:04:40.095594+05:30 Dark gnome-keyring-daemon[1862]: The PKCS#11 component was already initialized
+2026-03-27T11:04:40.096124+05:30 Dark gnome-keyring-daemon[2027]: discover_other_daemon: 1
+2026-03-27T11:04:40.113409+05:30 Dark gnome-keyring-daemon[1862]: The Secret Service was already initialized
+2026-03-27T11:04:40.114212+05:30 Dark gnome-keyring-daemon[2028]: discover_other_daemon: 1
+2026-03-27T11:04:40.114729+05:30 Dark gnome-keyring-daemon[2030]: discover_other_daemon: 1
+2026-03-27T11:04:42.313507+05:30 Dark polkitd[759]: Registered Authentication Agent for unix-session:2 (system bus name :1.77 [/usr/bin/gnome-shell], object path /org/freedesktop/PolicyKit1/AuthenticationAgent, locale en_IN)
+2026-03-27T11:04:44.465949+05:30 Dark gdm-launch-environment]: pam_unix(gdm-launch-environment:session): session closed for user gdm
+2026-03-27T11:04:44.479227+05:30 Dark systemd-logind[784]: Session c1 logged out. Waiting for processes to exit.
+2026-03-27T11:04:44.527192+05:30 Dark polkitd[759]: Unregistered Authentication Agent for unix-session:c1 (system bus name :1.38, object path /org/freedesktop/PolicyKit1/AuthenticationAgent, locale en_IN) (disconnected from bus)
+2026-03-27T11:04:44.533554+05:30 Dark systemd-logind[784]: Removed session c1.
+2026-03-27T11:04:49.514867+05:30 Dark PackageKit: uid 1000 is trying to obtain org.freedesktop.packagekit.system-sources-refresh auth (only_trusted:0)
+2026-03-27T11:04:49.528409+05:30 Dark PackageKit: uid 1000 obtained auth for org.freedesktop.packagekit.system-sources-refresh
+2026-03-27T11:04:50.789156+05:30 Dark gnome-keyring-daemon[1862]: asked to register item /org/freedesktop/secrets/collection/login/1, but it's already registered
+2026-03-27T11:04:54.726423+05:30 Dark (sd-pam): pam_unix(systemd-user:session): session closed for user gdm
+2026-03-27T11:05:01.334464+05:30 Dark CRON[4064]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-03-27T11:05:01.339210+05:30 Dark CRON[4064]: pam_unix(cron:session): session closed for user root
+2026-03-27T11:05:47.982862+05:30 Dark pkexec: pam_unix(polkit-1:session): session opened for user root(uid=0) by dark(uid=1000)
+2026-03-27T11:05:47.987183+05:30 Dark pkexec[4796]: dark: Executing command [USER=root] [TTY=unknown] [CWD=/home/dark] [COMMAND=/usr/lib/update-notifier/package-system-locked]
+2026-03-27T11:05:49.949310+05:30 Dark PackageKit: uid 1000 is trying to obtain org.freedesktop.packagekit.system-sources-refresh auth (only_trusted:0)
+2026-03-27T11:05:49.953091+05:30 Dark PackageKit: uid 1000 obtained auth for org.freedesktop.packagekit.system-sources-refresh
+2026-03-27T11:06:40.139040+05:30 Dark sudo:     dark : TTY=pts/0 ; PWD=/home/dark ; USER=root ; COMMAND=/usr/bin/apt full-upgrade
+2026-03-27T11:06:40.139941+05:30 Dark sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dark(uid=1000)
+2026-03-27T11:07:52.230199+05:30 Dark sudo: pam_unix(sudo:session): session closed for user root
+2026-03-27T11:11:58.705396+05:30 Dark systemd-logind[784]: Watching system buttons on /dev/input/event13 (Nothing Ear (open) (AVRCP))
+2026-03-27T11:15:01.355149+05:30 Dark CRON[7185]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-03-27T11:15:01.364847+05:30 Dark CRON[7185]: pam_unix(cron:session): session closed for user root
+2026-03-27T11:17:01.378990+05:30 Dark CRON[7574]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-03-27T11:17:01.389308+05:30 Dark CRON[7574]: pam_unix(cron:session): session closed for user root
+2026-03-27T11:25:01.407210+05:30 Dark CRON[7638]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-03-27T11:25:01.417379+05:30 Dark CRON[7638]: pam_unix(cron:session): session closed for user root
+2026-03-27T11:25:27.604542+05:30 Dark dbus-daemon[737]: [system] Rejected send message, 0 matched rules; type="method_return", sender=":1.74" (uid=1000 pid=1859 comm="/usr/bin/wireplumber" label="unconfined") interface="(unset)" member="(unset)" error name="(unset)" requested_reply="0" destination=":1.5" (uid=0 pid=735 comm="/usr/libexec/bluetooth/bluetoothd" label="unconfined")
+2026-03-27T11:30:01.431957+05:30 Dark CRON[7662]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-03-27T11:30:01.438772+05:30 Dark CRON[7662]: pam_unix(cron:session): session closed for user root
+2026-03-27T11:35:01.455278+05:30 Dark CRON[7745]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-03-27T11:35:01.464662+05:30 Dark CRON[7745]: pam_unix(cron:session): session closed for user root
+2026-03-27T11:45:01.482547+05:30 Dark CRON[7828]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-03-27T11:45:01.491711+05:30 Dark CRON[7828]: pam_unix(cron:session): session closed for user root
+2026-03-27T11:55:01.508849+05:30 Dark CRON[7857]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-03-27T11:55:01.518641+05:30 Dark CRON[7857]: pam_unix(cron:session): session closed for user root
+2026-03-27T12:05:01.534843+05:30 Dark CRON[7891]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-03-27T12:05:01.543999+05:30 Dark CRON[7891]: pam_unix(cron:session): session closed for user root
+2026-03-27T12:15:01.560757+05:30 Dark CRON[7920]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-03-27T12:15:01.570649+05:30 Dark CRON[7920]: pam_unix(cron:session): session closed for user root
+2026-03-27T12:17:01.598911+05:30 Dark CRON[7983]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-03-27T12:17:01.618772+05:30 Dark CRON[7983]: pam_unix(cron:session): session closed for user root
+2026-03-27T12:25:01.625829+05:30 Dark CRON[8151]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-03-27T12:25:01.628959+05:30 Dark CRON[8151]: pam_unix(cron:session): session closed for user root
+2026-03-27T12:30:01.634613+05:30 Dark CRON[8214]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-03-27T12:30:01.636701+05:30 Dark CRON[8214]: pam_unix(cron:session): session closed for user root
+2026-03-27T12:35:01.650284+05:30 Dark CRON[8263]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-03-27T12:35:01.659172+05:30 Dark CRON[8263]: pam_unix(cron:session): session closed for user root
+2026-03-27T12:45:01.668787+05:30 Dark CRON[8389]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-03-27T12:45:01.672839+05:30 Dark CRON[8389]: pam_unix(cron:session): session closed for user root
+2026-03-27T12:46:43.470474+05:30 Dark sudo:     dark : TTY=pts/0 ; PWD=/home/dark ; USER=root ; COMMAND=/usr/bin/apt update
+2026-03-27T12:46:43.473637+05:30 Dark sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dark(uid=1000)
+2026-03-27T12:46:57.564559+05:30 Dark sudo: pam_unix(sudo:session): session closed for user root
+2026-03-27T12:55:01.688338+05:30 Dark CRON[9349]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-03-27T12:55:01.698030+05:30 Dark CRON[9349]: pam_unix(cron:session): session closed for user root
+2026-03-27T13:05:01.706633+05:30 Dark CRON[9507]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-03-27T13:05:01.709895+05:30 Dark CRON[9507]: pam_unix(cron:session): session closed for user root
+2026-03-27T13:15:01.723954+05:30 Dark CRON[9743]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-03-27T13:15:01.730872+05:30 Dark CRON[9743]: pam_unix(cron:session): session closed for user root
+2026-03-27T13:15:18.145231+05:30 Dark sudo: pam_unix(sudo:auth): authentication failure; logname=dark uid=1000 euid=0 tty=/dev/pts/0 ruser=dark rhost=  user=dark
+2026-03-27T13:15:25.403782+05:30 Dark sudo:     dark : 3 incorrect password attempts ; TTY=pts/0 ; PWD=/home/dark ; USER=root ; COMMAND=/usr/bin/apt update
+2026-03-27T13:16:37.723166+05:30 Dark polkitd[759]: Unregistered Authentication Agent for unix-session:2 (system bus name :1.77, object path /org/freedesktop/PolicyKit1/AuthenticationAgent, locale en_IN) (disconnected from bus)
+2026-03-27T13:16:37.826928+05:30 Dark gdm-password]: pam_unix(gdm-password:session): session closed for user dark
+2026-03-27T13:16:37.873167+05:30 Dark systemd-logind[784]: Session 2 logged out. Waiting for processes to exit.
+2026-03-27T13:16:37.875400+05:30 Dark systemd-logind[784]: Removed session 2.
+2026-03-27T13:16:38.006965+05:30 Dark gdm-launch-environment]: pam_unix(gdm-launch-environment:session): session opened for user gdm(uid=121) by (uid=0)
+2026-03-27T13:16:38.047781+05:30 Dark systemd-logind[784]: New session c2 of user gdm.
+2026-03-27T13:16:38.121461+05:30 Dark (systemd): pam_unix(systemd-user:session): session opened for user gdm(uid=121) by gdm(uid=0)
+2026-03-27T13:16:40.356717+05:30 Dark polkitd[759]: Registered Authentication Agent for unix-session:c2 (system bus name :1.173 [/usr/bin/gnome-shell], object path /org/freedesktop/PolicyKit1/AuthenticationAgent, locale en_IN)
+2026-03-27T13:16:46.439812+05:30 Dark gdm-password]: pam_unix(gdm-password:auth): authentication failure; logname= uid=0 euid=0 tty=/dev/tty1 ruser= rhost=  user=dark
+2026-03-27T13:16:48.277224+05:30 Dark (sd-pam): pam_unix(systemd-user:session): session closed for user dark
+2026-03-27T13:16:51.483131+05:30 Dark gdm-password]: pam_unix(gdm-password:auth): authentication failure; logname= uid=0 euid=0 tty=/dev/tty1 ruser= rhost=  user=dark
+2026-03-27T13:16:57.014255+05:30 Dark gdm-password]: gkr-pam: unable to locate daemon control file
+2026-03-27T13:16:57.014395+05:30 Dark gdm-password]: gkr-pam: stashed password to try later in open session
+2026-03-27T13:16:57.027699+05:30 Dark gdm-password]: pam_unix(gdm-password:session): session opened for user dark(uid=1000) by dark(uid=0)
+2026-03-27T13:16:57.046778+05:30 Dark systemd-logind[784]: New session 23 of user dark.
+2026-03-27T13:16:57.081981+05:30 Dark (systemd): pam_unix(systemd-user:session): session opened for user dark(uid=1000) by dark(uid=0)
+2026-03-27T13:16:57.559546+05:30 Dark gdm-password]: gkr-pam: unlocked login keyring
+2026-03-27T13:16:58.421798+05:30 Dark gnome-keyring-daemon[10444]: The PKCS#11 component was already initialized
+2026-03-27T13:16:58.422930+05:30 Dark gnome-keyring-daemon[10601]: discover_other_daemon: 1
+2026-03-27T13:16:58.433433+05:30 Dark gnome-keyring-daemon[10444]: The Secret Service was already initialized
+2026-03-27T13:16:58.434991+05:30 Dark gnome-keyring-daemon[10604]: discover_other_daemon: 1
+2026-03-27T13:16:58.436398+05:30 Dark gnome-keyring-daemon[10605]: discover_other_daemon: 1
+2026-03-27T13:17:00.642870+05:30 Dark polkitd[759]: Registered Authentication Agent for unix-session:23 (system bus name :1.206 [/usr/bin/gnome-shell], object path /org/freedesktop/PolicyKit1/AuthenticationAgent, locale en_IN)
+2026-03-27T13:17:01.737535+05:30 Dark CRON[11114]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-03-27T13:17:01.744363+05:30 Dark CRON[11114]: pam_unix(cron:session): session closed for user root
+2026-03-27T13:17:02.795970+05:30 Dark gdm-launch-environment]: pam_unix(gdm-launch-environment:session): session closed for user gdm
+2026-03-27T13:17:02.822632+05:30 Dark systemd-logind[784]: Session c2 logged out. Waiting for processes to exit.
+2026-03-27T13:17:02.849605+05:30 Dark polkitd[759]: Unregistered Authentication Agent for unix-session:c2 (system bus name :1.173, object path /org/freedesktop/PolicyKit1/AuthenticationAgent, locale en_IN) (disconnected from bus)
+2026-03-27T13:17:02.861909+05:30 Dark systemd-logind[784]: Removed session c2.
+2026-03-27T13:17:06.154762+05:30 Dark PackageKit: uid 1000 is trying to obtain org.freedesktop.packagekit.system-sources-refresh auth (only_trusted:0)
+2026-03-27T13:17:06.159400+05:30 Dark PackageKit: uid 1000 obtained auth for org.freedesktop.packagekit.system-sources-refresh
+2026-03-27T13:17:07.391447+05:30 Dark gnome-keyring-daemon[10444]: asked to register item /org/freedesktop/secrets/collection/login/1, but it's already registered
+2026-03-27T13:17:12.988226+05:30 Dark (sd-pam): pam_unix(systemd-user:session): session closed for user gdm
+2026-03-27T13:19:31.819599+05:30 Dark sudo:     dark : TTY=pts/0 ; PWD=/home/dark ; USER=root ; COMMAND=/usr/bin/systemctl start ssh
+2026-03-27T13:19:31.820493+05:30 Dark sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dark(uid=1000)
+2026-03-27T13:19:31.828395+05:30 Dark sudo: pam_unix(sudo:session): session closed for user root
+2026-03-27T13:19:55.981444+05:30 Dark sudo:     dark : TTY=pts/0 ; PWD=/home/dark ; USER=root ; COMMAND=/usr/bin/apt install openssh-server
+2026-03-27T13:19:55.982662+05:30 Dark sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dark(uid=1000)
+2026-03-27T13:20:03.699122+05:30 Dark useradd[13827]: new user: name=sshd, UID=123, GID=65534, home=/run/sshd, shell=/usr/sbin/nologin, from=none
+2026-03-27T13:20:09.236375+05:30 Dark sudo: pam_unix(sudo:session): session closed for user root
+2026-03-27T13:20:23.111161+05:30 Dark sshd[14337]: Server listening on 0.0.0.0 port 22.
+2026-03-27T13:20:23.111573+05:30 Dark sshd[14337]: Server listening on :: port 22.
+2026-03-27T13:20:30.718573+05:30 Dark sshd[14338]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1  user=dark
+2026-03-27T13:20:32.524163+05:30 Dark sshd[14338]: Failed password for dark from 127.0.0.1 port 37038 ssh2
+2026-03-27T13:20:37.488234+05:30 Dark sshd[14338]: Failed password for dark from 127.0.0.1 port 37038 ssh2
+2026-03-27T13:20:41.669922+05:30 Dark sshd[14338]: Failed password for dark from 127.0.0.1 port 37038 ssh2
+2026-03-27T13:20:42.653825+05:30 Dark sshd[14338]: Connection closed by authenticating user dark 127.0.0.1 port 37038 [preauth]
+2026-03-27T13:20:42.654898+05:30 Dark sshd[14338]: PAM 2 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1  user=dark
+2026-03-27T13:21:17.035886+05:30 Dark sshd[14477]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1  user=dark
+2026-03-27T13:21:18.821935+05:30 Dark sshd[14477]: Failed password for dark from 127.0.0.1 port 34768 ssh2
+2026-03-27T13:21:23.466983+05:30 Dark sshd[14477]: Failed password for dark from 127.0.0.1 port 34768 ssh2
+2026-03-27T13:21:28.501137+05:30 Dark sshd[14477]: Failed password for dark from 127.0.0.1 port 34768 ssh2
+2026-03-27T13:21:30.201846+05:30 Dark sshd[14477]: Connection closed by authenticating user dark 127.0.0.1 port 34768 [preauth]
+2026-03-27T13:21:30.203400+05:30 Dark sshd[14477]: PAM 2 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1  user=dark

@@ -1,12 +1,19 @@
-# SIEM Brute Force Detection using Splunk
+## SIEM Brute Force Attack Detection using Splunk
 
 ## Objective
-Detect brute-force login attempts using Splunk SIEM by analyzing Linux authentication logs.
+This project simulates a real-world SOC detection scenario using Splunk SIEM.
 
 ## Tools Used
-- Splunk Cloud
-- Linux (auth.log)
+- Splunk Cloud (SIEM platform)
+- Linux (Zorin OS) – log generation
+- SSH – simulation of failed login attempts
 - SPL (Search Processing Language)
+
+## Attack Scenario
+
+An attacker attempts to gain unauthorized access by repeatedly trying incorrect passwords via SSH login.
+
+These repeated failures are logged in the system and analyzed in Splunk to detect brute-force behavior.
 
 ## Project Steps
 1. Generated failed login attempts using SSH
@@ -45,11 +52,12 @@ index=main "Failed password"
 index=main "Failed password"
 | timechart count
 
-
 ## Findings
-- Multiple failed login attempts detected
-- Repeated attempts from same IP indicate brute-force activity
-- Attack pattern visible over time
+
+- Detected multiple failed login attempts from the same IP address
+- Identified repeated authentication failures indicating brute-force activity
+- Observed attack patterns over time using time-based analysis
+- Successfully simulated and detected suspicious login behavior using SIEM queries
 
 ## Screenshots
 
@@ -66,3 +74,6 @@ index=main "Failed password"
 ![Brute](Screenshots/bruteforce_detected.png)
 
 ### Attack Timeline
+![Brute](Screenshots/attack_timeline.png)
+
+This project demonstrates practical SIEM-based detection aligned with SOC analyst responsibilities.

@@ -58,6 +58,7 @@ index=main "Failed password"
 - Identified repeated authentication failures indicating brute-force activity
 - Observed attack patterns over time using time-based analysis
 - Successfully simulated and detected suspicious login behavior using SIEM queries
+- Example: IP 127.0.0.1 generated multiple failed login attempts indicating brute-force behavior.
 
 ## Screenshots
 

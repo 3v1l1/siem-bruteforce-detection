@@ -76,4 +76,6 @@ index=main "Failed password"
 ### Attack Timeline
 ![Brute](Screenshots/attack_timeline.png)
 
-This project demonstrates practical SIEM-based detection aligned with SOC analyst responsibilities.
+## Key Takeaway
+
+This project demonstrates the ability to detect, analyze, and investigate brute-force attacks using SIEM tools, reflecting real SOC analyst responsibilities.
